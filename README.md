@@ -68,15 +68,22 @@
 | --- | --- | --- |
 | DrimFlow (워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
 | [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 3대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
-| EKS 공급망 보안 실증 | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
+| [EKS 공급망 보안 실증](https://github.com/WHS4-learning-crew/whitehat-supply-chain-security) | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
 | [seccomp-perf](https://github.com/tronve/seccomp-perf) | 4인 팀 PM · 커널 패치 · 측정 | 거부 캐시 패치 7개로 거부 검사 595ns → 90ns |
-| 온담 / 사자록 | 백엔드 | 폴백이 숨긴 AI 장애 규명, AI 근거 원문 대조, AI 호출과 트랜잭션 분리 |
-| Tour De Run | 4인 팀 PM · Firebase 보안 규칙 | 서버 없이 보안 규칙만으로 팀 기능 13개를 최소 권한으로 구현 |
+| [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
+| [사자록](https://github.com/likelion14th-Sajahou/Sajahou_back) | 백엔드 · 내 PR 29건 | AI 근거 원문 대조로 지어낸 인용 차단, AI 호출과 DB 트랜잭션 분리 |
+| [Tour De Run](https://github.com/TourDeRun/TourDeRun) | 4인 팀 PM · Firebase 보안 규칙 | 서버 없이 보안 규칙만으로 팀 기능 13개를 최소 권한으로 구현 |
+| [PITA](https://github.com/2026-PITA/AI-Presentation-Coach-Prototype) | 백엔드 설계 | 발표/면접 AI 코칭 웹 서비스, 중앙대 경영경제대학 창업 공모전 우수상 |
+| [미리살핌](https://github.com/2026-finance-ai-challenge-team-1234/Backend) | DB 설계/구축 | Django 모델 11개, 배포 DB의 pgvector 지원을 실측해 아키텍처 확정 |
 
 ## Github Stats
 
 <p align="left">
-<img src="https://github-readme-stats.vercel.app/api?username=tronve&show_icons=true&count_private=true&hide_border=true" alt="tronve's GitHub stats"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=tronve&theme=github_dark" alt="tronve's GitHub profile summary"/>
+</p>
+<p align="left">
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=tronve&theme=github_dark" alt="tronve's GitHub stats" height="180"/>
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=tronve&theme=github_dark" alt="tronve's top languages by commit" height="180"/>
 </p>
 
 ## Connect with me
