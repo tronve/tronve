@@ -71,7 +71,6 @@
 | [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
 | [사자록](https://github.com/likelion14th-Sajahou/Sajahou_back) | 백엔드 · 내 PR 29건 | AI 근거 원문 대조로 지어낸 인용 차단, AI 호출과 DB 트랜잭션 분리 |
 | [Tour De Run](https://github.com/TourDeRun/TourDeRun) | 4인 팀 PM · Firebase 보안 규칙 | 서버 없이 보안 규칙만으로 팀 기능 13개를 최소 권한으로 구현 |
-| [PITA](https://github.com/2026-PITA/AI-Presentation-Coach-Prototype) | 백엔드 설계 | 발표/면접 AI 코칭 웹 서비스, 중앙대 경영경제대학 창업 공모전 우수상 |
 | [미리살핌](https://github.com/2026-finance-ai-challenge-team-1234/Backend) | DB 설계/구축 | Django 모델 11개, 배포 DB의 pgvector 지원을 실측해 아키텍처 확정 |
 
 ## Github Stats
