@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> **Hi there!**
-
 ### 만든 기능도, '정상' 표시도 가설로 보고 실제로 동작하는지 끝까지 검증하는 백엔드·DevOps 개발자 권민찬입니다.
 
 - 드림시스 산학협력 캡스톤 **DrimFlow**(Spring 앱에 넣어 쓰는 워크플로 엔진) 메인 엔진/실행 파트 담당 — 트랜잭션·동시성·재기동 후 재개 설계, 테스트 408개, v1.2.0 릴리스
