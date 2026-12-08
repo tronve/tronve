@@ -1,5 +1,3 @@
-<img src="https://raw.githubusercontent.com/MartinHeinz/MartinHeinz/master/wave.gif" width="30px"> **Hi there!**
-
 ### 만든 기능도, '정상' 표시도 가설로 보고 실제로 동작하는지 끝까지 검증하는 백엔드·DevOps 개발자 권민찬입니다.
 
 - 드림시스 산학협력 캡스톤 **DrimFlow**(Spring 앱에 넣어 쓰는 워크플로 엔진) 메인 엔진/실행 파트 담당 — 트랜잭션·동시성·재기동 후 재개 설계, 테스트 408개, v1.2.0 릴리스
@@ -9,11 +7,6 @@
 - **멋쟁이사자처럼 14기** BE 파트 — 해커톤 프로젝트 '온담', '사자록' 백엔드 (AWS 배포, 외부 AI 연동)
 - 중앙대학교 소프트웨어학부 · SQLD, 네트워크관리사 2급, 리눅스마스터 2급
 - IoT 가전분야 캡스톤디자인 경진대회 아이디어상, 중앙대 경영경제대학 창업 공모전 우수상
-
-* 🔭 지금은 DrimFlow 고도화(서버 안정성)와 화이트햇스쿨에서 클라우드 보안을 다루고 있어요.
-* 🌱 PostgreSQL 백업·재해 복구, Linux 커널을 파고드는 중이에요.
-* 🤖 AI 도구는 결과를 직접 설명할 수 있을 때만 코드에 반영합니다.
-* ⚡ 연락은 [tronve@naver.com](mailto:tronve@naver.com) 으로 주세요.
 
 ## Minchan's Skill Set
 
