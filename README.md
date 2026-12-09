@@ -1,12 +1,21 @@
 ### 만든 기능도, '정상' 표시도 가설로 보고 실제로 동작하는지 끝까지 검증하는 백엔드·DevOps 개발자 권민찬입니다.
 
-- 드림시스 산학협력 캡스톤 **DrimFlow**(Spring 앱에 넣어 쓰는 워크플로 엔진) 메인 엔진/실행 파트 담당 — 트랜잭션·동시성·재기동 후 재개 설계, 테스트 408개, v1.2.0 릴리스
-- **화이트햇스쿨 4기** 클라우드 보안 8인 팀 PM — AWS EKS에 CI·배포 시점·런타임 3계층 공급망 보안 구축, 공격 시나리오 11/11 차단·탐지
-- PostgreSQL 백업/PITR 재해 복구 훈련 — DB 서버를 통째로 지운 뒤 명령 하나로 55~58초 만에 서비스 재개
-- Linux 커널 seccomp 성능 개선 4인 팀 PM — 거부 캐시 패치로 거부 검사 595ns → 90ns
-- **멋쟁이사자처럼 14기** BE 파트 — 해커톤 프로젝트 '온담', '사자록' 백엔드 (AWS 배포, 외부 AI 연동)
-- 중앙대학교 소프트웨어학부 · SQLD, 네트워크관리사 2급, 리눅스마스터 2급
+- 중앙대학교 소프트웨어학부 · 화이트햇스쿨 4기 · 멋쟁이사자처럼 14기 BE
+- SQLD, 네트워크관리사 2급, 리눅스마스터 2급
 - IoT 가전분야 캡스톤디자인 경진대회 아이디어상, 중앙대 경영경제대학 창업 공모전 우수상
+
+## 주요 프로젝트
+
+| 프로젝트 | 역할 | 한 줄 성과 |
+| --- | --- | --- |
+| DrimFlow (Spring 앱에 넣어 쓰는 워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 · 테스트 408개 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
+| [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 3대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
+| [EKS 공급망 보안 실증](https://github.com/WHS4-learning-crew/whitehat-supply-chain-security) | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
+| [seccomp-perf](https://github.com/tronve/seccomp-perf) | 4인 팀 PM · 커널 패치 · 측정 | 거부 캐시 패치 7개로 거부 검사 595ns → 90ns(85% 감소) |
+| [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
+| [사자록](https://github.com/likelion14th-Sajahou/Sajahou_back) | 백엔드 · 내 PR 29건 | AI 근거 원문 대조로 지어낸 인용 차단, AI 호출과 DB 트랜잭션 분리 |
+| [Tour De Run](https://github.com/TourDeRun/TourDeRun) | 4인 팀 PM · Firebase 보안 규칙 | 서버 없이 보안 규칙만으로 팀 기능 13개를 최소 권한으로 구현 |
+| [미리살핌](https://github.com/2026-finance-ai-challenge-team-1234/Backend) | DB 설계/구축 | Django 모델 11개, 배포 DB의 pgvector 지원을 실측해 아키텍처 확정 |
 
 ## Minchan's Skill Set
 
@@ -50,23 +59,6 @@
 <a href="https://developer.android.com/jetpack/compose" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/jetpackcompose/jetpackcompose-original.svg" alt="Jetpack Compose" width="40" height="40"/></a>
 <a href="https://firebase.google.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/firebase/firebase-original.svg" alt="Firebase" width="40" height="40"/></a>
 </p>
-
-## 애용하는 스택
-
-- Java 21, Spring Boot, JPA/JDBC, PostgreSQL, Testcontainers, Docker, GitHub Actions, AWS, Ansible
-
-## 주요 프로젝트
-
-| 프로젝트 | 역할 | 한 줄 성과 |
-| --- | --- | --- |
-| DrimFlow (워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
-| [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 3대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
-| [EKS 공급망 보안 실증](https://github.com/WHS4-learning-crew/whitehat-supply-chain-security) | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
-| [seccomp-perf](https://github.com/tronve/seccomp-perf) | 4인 팀 PM · 커널 패치 · 측정 | 거부 캐시 패치 7개로 거부 검사 595ns → 90ns |
-| [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
-| [사자록](https://github.com/likelion14th-Sajahou/Sajahou_back) | 백엔드 · 내 PR 29건 | AI 근거 원문 대조로 지어낸 인용 차단, AI 호출과 DB 트랜잭션 분리 |
-| [Tour De Run](https://github.com/TourDeRun/TourDeRun) | 4인 팀 PM · Firebase 보안 규칙 | 서버 없이 보안 규칙만으로 팀 기능 13개를 최소 권한으로 구현 |
-| [미리살핌](https://github.com/2026-finance-ai-challenge-team-1234/Backend) | DB 설계/구축 | Django 모델 11개, 배포 DB의 pgvector 지원을 실측해 아키텍처 확정 |
 
 ## Github Stats
 
