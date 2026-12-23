@@ -8,8 +8,8 @@
 
 | 프로젝트 | 역할 | 한 줄 성과 |
 | --- | --- | --- |
-| DrimFlow (Spring 앱에 넣어 쓰는 워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 · 테스트 408개 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
-| [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 3대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
+| DrimFlow (Spring 앱에 넣어 쓰는 워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 · 테스트 1,308개 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
+| [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 5대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
 | [EKS 공급망 보안 실증](https://github.com/WHS4-learning-crew/whitehat-supply-chain-security) | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
 | [seccomp-perf](https://github.com/tronve/seccomp-perf) | 4인 팀 PM · 커널 패치 · 측정 | 거부 캐시 패치 7개로 거부 검사 595ns → 90ns(85% 감소) |
 | [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
