@@ -8,8 +8,8 @@
 
 | 프로젝트 | 역할 | 한 줄 성과 |
 | --- | --- | --- |
-| DrimFlow (Spring 앱에 넣어 쓰는 워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 · 테스트 1,308개 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
-| [postgres-backup-dr-lab](https://github.com/tronve/postgres-backup-dr-lab) | DrimFlow 고도화(서버 안정성) | 서버 5대 Ansible 구성, DB 서버 삭제 후 복구 수동 15분 45초 → 55~58초 |
+| DrimFlow (Spring 앱에 넣어 쓰는 워크플로 엔진, 비공개) | 메인 엔진/실행 파트 · 내 PR 52건 · 팀 전체 테스트 1,308개 | 실패한 주문의 재고 차감까지 묶음 롤백, 동시 승인 신호는 DB 제약으로 한 번만 반영 |
+| [DrimFlow 고도화 (postgres-backup-dr-lab)](https://github.com/tronve/postgres-backup-dr-lab) | 혼자 진행 · 서버 안정성, AWS와 Kubernetes 배포, 보안 점검 | DB 서버를 지워도 55\~58초 뒤 재개(첫 수동 복구 15분 45초), 커밋 뒤 12\~48초에 배포하고 버전 교체 6회에서 멈춘 주문 0건, AWS 침입 시험의 열린 길 6 → 0가지 |
 | [EKS 공급망 보안 실증](https://github.com/WHS4-learning-crew/whitehat-supply-chain-security) | 8인 팀 PM · CI/권한 | Ready인데 막지 못하던 정책 3건을 찾아 고쳐 시나리오 11/11 차단·탐지 |
 | [seccomp-perf](https://github.com/tronve/seccomp-perf) | 4인 팀 PM · 커널 패치 · 측정 | 거부 캐시 패치 7개로 거부 검사 595ns → 90ns(85% 감소) |
 | [온담](https://github.com/Dream-of-WildGeese/Wild_Geese_back) | 백엔드 · 내 PR 45건 | 6개 도메인 API·AWS 배포, 폴백이 숨긴 AI 장애를 로그로 규명 |
@@ -32,10 +32,15 @@
 <p align="left">
 <a href="https://aws.amazon.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/amazonwebservices/amazonwebservices-original.svg" alt="AWS" width="40" height="40"/></a>
 <a href="https://kubernetes.io" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/kubernetes/kubernetes-original.svg" alt="Kubernetes (EKS)" width="40" height="40"/></a>
+<a href="https://helm.sh" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/helm/helm-original.svg" alt="Helm" width="40" height="40"/></a>
+<a href="https://argo-cd.readthedocs.io" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/argocd/argocd-original.svg" alt="Argo CD" width="40" height="40"/></a>
+<a href="https://developer.hashicorp.com/terraform" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/terraform/terraform-original.svg" alt="Terraform" width="40" height="40"/></a>
 <a href="https://www.docker.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/docker/docker-original.svg" alt="Docker" width="40" height="40"/></a>
 <a href="https://nginx.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/nginx/nginx-original.svg" alt="Nginx" width="40" height="40"/></a>
 <a href="https://github.com/features/actions" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/githubactions/githubactions-original.svg" alt="GitHub Actions" width="40" height="40"/></a>
 <a href="https://www.ansible.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ansible/ansible-original.svg" alt="Ansible" width="40" height="40"/></a>
+<a href="https://prometheus.io" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/prometheus/prometheus-original.svg" alt="Prometheus" width="40" height="40"/></a>
+<a href="https://grafana.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/grafana/grafana-original.svg" alt="Grafana" width="40" height="40"/></a>
 <a href="https://ubuntu.com" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/ubuntu/ubuntu-original.svg" alt="Ubuntu" width="40" height="40"/></a>
 <a href="https://www.linux.org" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/linux/linux-original.svg" alt="Linux" width="40" height="40"/></a>
 <a href="https://www.gnu.org/software/bash" target="_blank"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/bash/bash-original.svg" alt="Shell" width="40" height="40"/></a>
